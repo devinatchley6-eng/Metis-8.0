@@ -1,0 +1,70 @@
+metis/
+├── .github/
+│   └── workflows/
+│       ├── ci.yml                 # Run tests on push/PR
+│       └── pages.yml               # Deploy web interface to GitHub Pages
+├── docs/                            # Documentation
+│   ├── api/                         # Auto-generated API docs
+│   ├── guides/                       # User guides
+│   ├── theory/                       # Theoretical foundations
+│   └── index.md                      # Documentation home
+├── empirical/                        # Empirical validation scripts
+│   ├── hardware/
+│   │   ├── codes2_hardware_test.py   # CODES‑2 energy measurement
+│   │   ├── deepfreeze_gpt2.py        # Deepfreeze on GPT‑2
+│   │   └── fam_tle_cifar.py          # FAM‑TLE on CIFAR‑10 activations
+│   ├── real_data/
+│   │   ├── conflict_score_osc.py     # Conflict Score on OSC 2015
+│   │   └── download_data.sh           # Script to fetch datasets
+│   ├── quantum/
+│   │   └── quantum_inference_qiskit.py # Qiskit integration
+│   ├── coq/
+│   │   └── coq_kernel_integration.py   # Coq proof verification
+│   └── README.md                       # Instructions for empirical tests
+├── src/                               # Core Metis modules
+│   ├── codes2.py                       # CODES‑2 simulation
+│   ├── conflict_score.py                # Conflict Score computation
+│   ├── deepfreeze.py                     # Deepfreeze defense
+│   ├── fam_tle.py                         # FAM‑TLE Lipschitz estimator
+│   ├── bayesian_conjugate.py              # Bayesian updating
+│   ├── meta_bandit.py                      # Meta-Bandit selection
+│   ├── fdr_cert.py                          # FDR certification
+│   ├── community_consensus.py               # Consensus aggregation
+│   ├── quantum_inference.py                  # Quantum inference stub
+│   ├── coq_kernel.py                          # Coq proof interface
+│   ├── codes3_hardware.py                      # CODES‑3 hardware telemetry
+│   └── __init__.py
+├── tests/                              # Unit and integration tests
+│   ├── test_codes2.py
+│   ├── test_conflict_score.py
+│   ├── test_deepfreeze.py
+│   ├── test_fam_tle.py
+│   ├── test_bayesian.py
+│   ├── test_meta_bandit.py
+│   ├── test_fdr.py
+│   ├── test_consensus.py
+│   ├── test_quantum.py
+│   ├── test_coq.py
+│   ├── test_codes3.py
+│   └── conftest.py                      # Pytest configuration
+├── web/                                 # Web interface (Flask)
+│   ├── app.py                             # Main Flask app
+│   ├── templates/
+│   │   ├── index.html                      # Dashboard
+│   │   ├── codes2.html                      # CODES‑2 visualizer
+│   │   ├── conflict.html                     # Conflict Score analyzer
+│   │   └── deepfreeze.html                    # Deepfreeze demo
+│   ├── static/
+│   │   ├── css/style.css
+│   │   └── js/scripts.js
+│   └── requirements.txt                    # Web-specific dependencies
+├── scripts/                             # Utility scripts
+│   ├── run_all_tests.sh                   # Run all tests
+│   ├── generate_docs.sh                    # Build documentation
+│   └── deploy_web.sh                        # Deploy web app
+├── .gitignore
+├── LICENSE
+├── README.md                              # Project overview
+├── requirements.txt                        # Core dependencies
+├── setup.py                                # Installable package
+└── pyproject.toml                          # Modern Python config
